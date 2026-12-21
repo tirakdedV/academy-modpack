@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "5824fda1c95e4d81285e2033e99b2f2e239814fac7bef865cb49a451f568efe7"
+hash = "33e81f2f85426cbf27b4346ab5c03b6676b285bbf94a99e679ac04ee3513f709"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3495,8 +3495,8 @@ file = "mods/academy-atlas-butins-1.0.0-fabric-1.21.1.jar"
 hash = "0bc4ac7d2333919d88ec97a66d0fef7773fdda552c5e9874063928eeeea58ce5"
 
 [[files]]
-file = "mods/academy-cobblemonclicker-3.0.0-alpha.5-mc1.21.1.jar"
-hash = "bbd9a4d1562660d9e05aa0bd07a86157ea9f3d0f2872709985cf54d19373da65"
+file = "mods/academy-cobblemonclicker-3.0.0-alpha.6-mc1.21.1.jar"
+hash = "d19ab3079175b457ebb4de082482769d1a6db92af53d9415489999f01a53d6c7"
 
 [[files]]
 file = "mods/academy-daycare-client-0.4.15-beta-CA184rc1.jar"
