@@ -1,0 +1,12 @@
+name = "CobbleRods"
+filename = "CobbleRods-fabric-1.1.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vrrcnWlG/versions/4W6LUxCW/CobbleRods-fabric-1.1.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "13f9e5be709bf1be89f6e78cbdfa0a1bf6e21af7"
+
+[update.modrinth]
+mod-id = "vrrcnWlG"
+version = "4W6LUxCW"

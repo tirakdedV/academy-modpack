@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "975801abe1af6fc1709ed2cd5b0680a4ea1daca7a5862e78b4ff941bb1420191"
+hash = "7c17d29cc88ac4854b5aa04dd8f6dcb5431e05ccd517a1552769db99485d3d0c"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3763,6 +3763,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon_battle_tower-fabric-1.11.24-academy-icon-v2.jar"
 hash = "cd1cf0f9fc83f67a56c779d909f38db900fa371e0f3ff3e43c556db5d8084595"
+
+[[files]]
+file = "mods/cobblerods.pw.toml"
+hash = "a5422f54ba4ff1db24093fa837f15656ff87f0aba07ecbec76ad66b772041b0c"
+metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
