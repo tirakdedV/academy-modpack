@@ -34,10 +34,13 @@ public final class PackGuard implements ModInitializer {
     static String versionManuelle = "";
     static boolean refuserSansMod = true;
     static int rappelMinutes = 5;
-    static int verifMinutes = 5;
+    static int verifMinutes = 2;
 
     static volatile String attendue;          // version publiée en vigueur
     static volatile String indexAttendu;      // empreinte de l'index publié (pack.toml [index] hash)
+    static volatile String precedente, indexPrecedent;  // version d'avant, tolérée pendant GRACE_MS
+    static volatile long changementMs;
+    static final long GRACE_MS = 10 * 60 * 1000L;
     static final Set<UUID> enRetard = ConcurrentHashMap.newKeySet();
     static ScheduledExecutorService minuterie;
     static MinecraftServer serveur;
@@ -59,7 +62,10 @@ public final class PackGuard implements ModInitializer {
             try { if (buf.isReadable()) idx = buf.method_19772(); } catch (Throwable ignored) {}
             String a = attendue;
             boolean indexOk = !idx.isEmpty() && indexAttendu != null && idx.equalsIgnoreCase(indexAttendu);
-            if (a != null && !a.isEmpty() && !a.equals(v) && !indexOk) {
+            boolean grace = System.currentTimeMillis() - changementMs < GRACE_MS
+                && ((precedente != null && precedente.equals(v)) || (!idx.isEmpty() && idx.equalsIgnoreCase(indexPrecedent)));
+            boolean plusRecente = a != null && comparer(v, a) > 0;
+            if (a != null && !a.isEmpty() && !a.equals(v) && !indexOk && !grace && !plusRecente) {
                 handler.method_14380(texte(
                     "§6Modpack pas à jour\n\n§fTa version : §c" + v + "§f  —  version actuelle : §a" + a + "\n\n"
                   + "§eFerme complètement le jeu et relance-le depuis Prism.\n§7La mise à jour s'installe toute seule au lancement."));
@@ -107,20 +113,53 @@ public final class PackGuard implements ModInitializer {
         if (url.isEmpty()) { attendue = versionManuelle.isEmpty() ? null : versionManuelle; return; }
         try {
             HttpClient c = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10)).followRedirects(HttpClient.Redirect.NORMAL).build();
-            HttpResponse<String> r = c.send(HttpRequest.newBuilder(URI.create(url + (url.contains("?") ? "&" : "?") + "t=" + System.currentTimeMillis()))
+            HttpResponse<String> r = null;
+            String api = versApi(url);
+            if (api != null) {
+                try {
+                    r = c.send(HttpRequest.newBuilder(URI.create(api)).timeout(Duration.ofSeconds(15))
+                        .header("Accept", "application/vnd.github.raw").header("User-Agent", "AcademyPackGuard").build(),
+                        HttpResponse.BodyHandlers.ofString());
+                    if (r.statusCode() != 200) r = null;
+                } catch (Exception ignored) { r = null; }
+            }
+            if (r == null) r = c.send(HttpRequest.newBuilder(URI.create(url + (url.contains("?") ? "&" : "?") + "t=" + System.currentTimeMillis()))
                 .timeout(Duration.ofSeconds(15)).header("Cache-Control", "no-cache").build(), HttpResponse.BodyHandlers.ofString());
             if (r.statusCode() != 200) return;
             Matcher m = Pattern.compile("(?m)^\\s*version\\s*=\\s*\"([^\"]+)\"").matcher(r.body());
             if (!m.find()) return;
             String nouvelle = m.group(1);
             Matcher mi = Pattern.compile("\\[index\\][^\\[]*?hash\\s*=\\s*\"([0-9a-fA-F]+)\"").matcher(r.body());
-            if (mi.find()) indexAttendu = mi.group(1).toLowerCase();
+            String nouvelIndex = mi.find() ? mi.group(1).toLowerCase() : null;
             String ancienne = attendue;
+            if (ancienne != null && !ancienne.equals(nouvelle)) {
+                precedente = ancienne; indexPrecedent = indexAttendu; changementMs = System.currentTimeMillis();
+            }
+            if (nouvelIndex != null) indexAttendu = nouvelIndex;
             attendue = nouvelle;
             if (ancienne != null && !ancienne.equals(nouvelle) && serveur != null) serveur.execute(() -> annoncer(nouvelle));
         } catch (Exception e) {
             System.out.println("[Academy Pack] vérification impossible : " + e);
         }
+    }
+
+    /** raw.githubusercontent.com/proprio/depot/branche/chemin -> API GitHub (pas de cache CDN). */
+    static String versApi(String u) {
+        Matcher m = Pattern.compile("^https://raw\\.githubusercontent\\.com/([^/]+)/([^/]+)/([^/]+)/(.+?)(\\?.*)?$").matcher(u);
+        if (!m.matches()) return null;
+        return "https://api.github.com/repos/" + m.group(1) + "/" + m.group(2) + "/contents/" + m.group(4) + "?ref=" + m.group(3);
+    }
+
+    /** Compare deux versions « 1.0.7 » ; >0 si a est plus récente que b. */
+    static int comparer(String a, String b) {
+        try {
+            String[] x = a.split("[.-]"), y = b.split("[.-]");
+            for (int i = 0; i < Math.max(x.length, y.length); i++) {
+                int p = i < x.length ? Integer.parseInt(x[i]) : 0, q = i < y.length ? Integer.parseInt(y[i]) : 0;
+                if (p != q) return Integer.compare(p, q);
+            }
+        } catch (Exception e) { return 0; }
+        return 0;
     }
 
     static void annoncer(String v) {
@@ -153,7 +192,7 @@ public final class PackGuard implements ModInitializer {
                     + "# Refuser les joueurs qui n'ont pas le launcher Prism Academy (true/false)\n"
                     + "refuserSansMod=true\n"
                     + "# Minutes entre deux vérifications de nouvelle version\n"
-                    + "verifMinutes=5\n"
+                    + "verifMinutes=2\n"
                     + "# Minutes entre deux rappels aux joueurs pas à jour\n"
                     + "rappelMinutes=5\n";
                 Files.writeString(CONF, def, StandardCharsets.UTF_8);
@@ -163,7 +202,7 @@ public final class PackGuard implements ModInitializer {
         url = p.getProperty("url", "").trim();
         versionManuelle = p.getProperty("version", "").trim();
         refuserSansMod = !"false".equalsIgnoreCase(p.getProperty("refuserSansMod", "true").trim());
-        try { verifMinutes = Integer.parseInt(p.getProperty("verifMinutes", "5").trim()); } catch (Exception ignored) {}
+        try { verifMinutes = Integer.parseInt(p.getProperty("verifMinutes", "2").trim()); } catch (Exception ignored) {}
         try { rappelMinutes = Integer.parseInt(p.getProperty("rappelMinutes", "5").trim()); } catch (Exception ignored) {}
     }
 }
