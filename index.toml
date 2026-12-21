@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "51c18dc8694861beb47a67894e61044864214435389f6d3a274704d9566ff96c"
+hash = "6d6b9230dd8b8aac527f8929b7c2fc1fa0365deccca856216de979d6f5c6a6fe"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3264,7 +3264,7 @@ hash = "0bc4ac7d2333919d88ec97a66d0fef7773fdda552c5e9874063928eeeea58ce5"
 
 [[files]]
 file = "mods/academy-cobblemonclicker-3.0.0-alpha.4-mc1.21.1.jar"
-hash = "f1e6413642f40dc5d869c3b9f77f9bccaf11dda1e73550be436c1864ab9159ed"
+hash = "c613b727f74929a3dc3122d0c0e0b4206e8fcc40bcc5e08d157bf4c7ff66ad99"
 
 [[files]]
 file = "mods/academy-daycare-client-0.4.15-beta-CA184rc1.jar"
