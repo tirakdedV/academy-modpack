@@ -1,12 +1,12 @@
 name = "Cobblemon Academy"
 author = "Academy"
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7f1224308c1a1af4a9e41ab97a2a1fb376c0da373d4bcc1d565600969368505e"
+hash = "d724555438bf2d1ebd58ee9adb866c1cef76110750e3b22e8a52646c40f68acc"
 
 [versions]
 minecraft = "1.21.1"
