@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+hash = "44e161e4495cac2cf7858043e9e6418e9579f0ddcfae826f9a372622968ce066"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3248,11 +3248,15 @@ hash = "d1e7cbb16aef8c4b96cca22288f7db444d8932996553f0d4edffea2de352d67e"
 
 [[files]]
 file = "mods/DeltaClient-5.6.3-no-attack3-CA184rc1-sons1.jar"
-hash = "c8e3d58def77a81214ec9c6ce116b12252d5dfeb2f7cd8d35b87acf5158fe156"
+hash = "064def566631f9e9fa584fad17c190725d3baf03cb015c371431b2a423dd7b12"
 
 [[files]]
 file = "mods/DeltaClient-5.6.3-no-attack3-CA184rc1.jar"
 hash = "3777d24bd0ddbbe5a1174e4ddbd74ca8c4599afeeaabaccaae060bd544875096"
+
+[[files]]
+file = "mods/Impactor-Fabric-5.3.5+1.21.1.jar"
+hash = "02312d1b101e67f9d2a0476ad6aafabb0b4cabab787f85ecf871ffce8d59f8a9"
 
 [[files]]
 file = "mods/academy-atlas-butins-1.0.0-fabric-1.21.1.jar"
