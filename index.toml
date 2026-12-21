@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "8c54bfab7f1ae9bd1a7148eae41e7b0a8f4ad3726e0cac70f823a2d45db9e60c"
+hash = "51c18dc8694861beb47a67894e61044864214435389f6d3a274704d9566ff96c"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -566,7 +566,7 @@ hash = "b5d3c19b5dd840eecdb11e1d482b550c23bd475fd8877697b2e586d0b715e98f"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "14e08dd11f4bc1543dd2fc938ec4a40d0519090c9f0d60c21391f08eac1c5e0c"
+hash = "043501e0bbbcc217248919f65923401cc6fb0b1a34dcbb3fe6389673e2c18b27"
 preserve = true
 
 [[files]]
