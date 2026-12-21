@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "d9c52b6b689187b22333d76269468cec96320d8f28fe074535fb1baca786059a"
+hash = "bdd4dd779373a660f87d8001ac73b4f0ca88b6871486eee09fae3a47934ecb32"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3670,6 +3670,11 @@ metafile = true
 [[files]]
 file = "mods/chat-animation-smooth-chat.pw.toml"
 hash = "3e7f2387df845453aeb46ec07bbd08180a8c8d74a72cba69574e84147770e1cc"
+metafile = true
+
+[[files]]
+file = "mods/chunk-loaders.pw.toml"
+hash = "da92e26a988611f843392d526604ba315863a64919ed42bd76d58bc788d7e4ce"
 metafile = true
 
 [[files]]

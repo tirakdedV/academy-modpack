@@ -84,6 +84,17 @@ def main():
         fichiers.append((meta_rel, sha(data), True, False))
         nb_cf += 1
 
+    # 1b) Fiches écrites à la main (mods Modrinth) : source/metafichiers/<dossier>/*.pw.toml
+    extra = SRC / "metafichiers"
+    if extra.exists():
+        for p in sorted(extra.rglob("*.pw.toml")):
+            meta_rel = p.relative_to(extra).as_posix()
+            data = p.read_bytes()
+            (DEPOT / meta_rel).parent.mkdir(parents=True, exist_ok=True)
+            (DEPOT / meta_rel).write_bytes(data)
+            fichiers.append((meta_rel, sha(data), True, False))
+            nb_cf += 1
+
     # 2) Tout le reste : fichiers Academy hébergés dans le dépôt
     nb_brut = 0
     for d in DOSSIERS:
