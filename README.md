@@ -27,3 +27,8 @@ Rien à faire : quand le serveur annonce une mise à jour, quitte le jeu et rela
 Technique : adresse du pack `https://raw.githubusercontent.com/tirakdedV/academy-modpack/main/pack.toml`.
 Les mods publiés sur CurseForge sont téléchargés depuis CurseForge ; les mods et packs propres à Academy sont hébergés ici.
 `outils/` contient le générateur du pack et les sources du mod **Academy Pack Guard**.
+
+## Crédits
+
+- Shaders : **Complementary Reimagined** par EminGT (https://www.complementary.dev/) avec **Euphoria Patches** par SpacEagle17,
+  générés par le mod Euphoria Patcher inclus dans le pack.

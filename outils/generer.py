@@ -20,7 +20,7 @@ DOSSIERS = ["mods", "resourcepacks", "shaderpacks", "config", "defaultconfigs", 
 EXCLUS = [r"^config/academy_clicker/", r"/\.archive-unpack/", r"\.bak$", r"\.log$", r"(^|/)desktop\.ini$",
           r"(^|/)Thumbs\.db$", r"^config\.zip$", r"^config/academy-pack/",
           r"^resourcepacks/Pokemusic", r"NCR-Encryption", r"username-cache", r"^config/litematica/litematica_",
-          r"^config/spark/tmp/", r"^config/resourceful-config-web\.json$", r"^shaderpacks/ComplementaryReimagined[^/]*/"]   # musiques : distribuées à part (droits d'auteur)
+          r"^config/spark/tmp/", r"^config/resourceful-config-web\.json$"]   # musiques : distribuées à part (droits d'auteur)
 # Fichiers installés une seule fois (le joueur peut ensuite les modifier sans qu'ils soient écrasés)
 PRESERVER = [r"^servers\.dat$", r"^config/defaultoptions/"]
 # Packs de ressources CurseForge présents mais pas activés : pas besoin de les distribuer
