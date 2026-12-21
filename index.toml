@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "c8e58b248cbb9c46ea49177cd5fa61281ec33ec875325858d2cf7bf6da73288a"
+hash = "7c04a0fc70c361f001ca9007616c5f1824460c6b85a96ea16a84160533804e50"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3491,8 +3491,8 @@ file = "mods/Impactor-Fabric-5.3.5+1.21.1.jar"
 hash = "02312d1b101e67f9d2a0476ad6aafabb0b4cabab787f85ecf871ffce8d59f8a9"
 
 [[files]]
-file = "mods/academy-atlas-butins-1.0.0-fabric-1.21.1.jar"
-hash = "0bc4ac7d2333919d88ec97a66d0fef7773fdda552c5e9874063928eeeea58ce5"
+file = "mods/academy-atlas-butins-1.0.1-fabric-1.21.1.jar"
+hash = "4357b50bc7cd34856934fd852b7c6b4df5dee3d8ba47019b261e980ab7e6891e"
 
 [[files]]
 file = "mods/academy-cobblemonclicker-3.0.0-alpha.7-mc1.21.1.jar"
