@@ -50,7 +50,7 @@ def main():
 
     # Repart d'un dépôt propre (on garde .git, README et les fichiers web)
     for p in DEPOT.iterdir():
-        if p.name in (".git", "README.md", "index.html", ".nojekyll", "LISEZMOI.md", "outils"):
+        if p.name in (".git", "README.md", "index.html", ".nojekyll", "LISEZMOI.md", "outils", "installation"):
             continue
         shutil.rmtree(p) if p.is_dir() else p.unlink()
 
