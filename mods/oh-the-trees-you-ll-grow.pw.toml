@@ -1,0 +1,12 @@
+name = "Oh The Trees You'll Grow"
+filename = "Oh-The-Trees-Youll-Grow-fabric-1.21.1-5.0.14.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6607/559/Oh-The-Trees-Youll-Grow-fabric-1.21.1-5.0.14.jar"
+hash-format = "sha1"
+hash = "41dd8347085b07889d92100b7068450443fd6814"
+
+[update.curseforge]
+file-id = 6607559
+project-id = 962544

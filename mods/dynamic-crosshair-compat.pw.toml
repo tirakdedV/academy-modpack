@@ -1,0 +1,12 @@
+name = "Dynamic Crosshair Compat"
+filename = "dynamiccrosshaircompat-4.4+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7082/965/dynamiccrosshaircompat-4.4%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "b1319c5272e03311b23195a5e51f061e2781ded6"
+
+[update.curseforge]
+file-id = 7082965
+project-id = 632420

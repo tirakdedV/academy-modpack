@@ -1,0 +1,12 @@
+name = "Client Sort"
+filename = "clientsort-fabric-1.3.3+1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6435/237/clientsort-fabric-1.3.3%2B1.21.jar"
+hash-format = "sha1"
+hash = "96a09b74c15ad2f17942493188dd6a0c3ba6736b"
+
+[update.curseforge]
+file-id = 6435237
+project-id = 1049891

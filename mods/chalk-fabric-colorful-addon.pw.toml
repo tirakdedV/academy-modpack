@@ -1,0 +1,12 @@
+name = "Chalk (Fabric): Colorful Addon"
+filename = "chalk-colorful-addon-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/4159/802/chalk-colorful-addon-2.1.1.jar"
+hash-format = "sha1"
+hash = "7891048abc1c9dc3e577cf74f0e860a5e9dad342"
+
+[update.curseforge]
+file-id = 4159802
+project-id = 638881

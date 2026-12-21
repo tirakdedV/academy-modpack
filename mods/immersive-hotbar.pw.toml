@@ -1,0 +1,12 @@
+name = "Immersive Hotbar"
+filename = "immersive-hotbar-1.0.4-1.21-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6713/557/immersive-hotbar-1.0.4-1.21-1.21.1.jar"
+hash-format = "sha1"
+hash = "6b56e8017c312e79c2d29728b1c41821bbaad2fb"
+
+[update.curseforge]
+file-id = 6713557
+project-id = 1238099

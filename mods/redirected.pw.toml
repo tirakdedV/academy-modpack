@@ -1,0 +1,12 @@
+name = "Redirected"
+filename = "redirected-fabric-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6148/843/redirected-fabric-1.0.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "011d12caee56de47fa3f89b84c8d19461a123c2c"
+
+[update.curseforge]
+file-id = 6148843
+project-id = 1191845

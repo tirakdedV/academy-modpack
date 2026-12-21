@@ -1,0 +1,286 @@
+{
+  "ownerUuid": "7ac3c39f23d5472aa7c924798265fa15",
+  "isSetupComplete": false,
+  "phoneNumber": "",
+  "pinCode": "",
+  "pinSalt": "",
+  "pinEnabled": false,
+  "pinResetRequired": false,
+  "alwaysLock": false,
+  "biometricEnabled": false,
+  "appliedPinResetRevisions": {},
+  "appliedGlobalPhoneResetRevisions": {},
+  "homeWallpaper": "default_home",
+  "lockWallpaper": "default_lock",
+  "pcWallpaper": "default_home",
+  "themeMode": "DARK",
+  "accentColor": -16087809,
+  "dynamicIslandEnabled": true,
+  "showBatteryPercent": true,
+  "language": "AUTO",
+  "notifications": [],
+  "notificationsEnabled": true,
+  "showPreviewsLocked": true,
+  "notificationBadgeCount": 0,
+  "wifiEnabled": true,
+  "bluetoothEnabled": false,
+  "airplaneModeEnabled": false,
+  "doNotDisturbEnabled": false,
+  "brightness": 75,
+  "volume": 50,
+  "ringtoneSourceType": "BUILTIN",
+  "ringtoneSourceId": "classic",
+  "ringtoneDisplayName": "Classique",
+  "ringtoneVolume": 70,
+  "globalLevel": 1,
+  "globalXp": 0,
+  "globalXpRequired": 200,
+  "globalXpTotal": 0,
+  "globalXpBanked": 0,
+  "globalXpPercent": 0.0,
+  "rankName": "Apprenti Dresseur",
+  "bioEpopee": "",
+  "streakDays": 0,
+  "streakBonusMultiplier": 1.0,
+  "xpMultiplier": 1.0,
+  "xpMultiplierTotal": 1.0,
+  "xpMultServer": 1.0,
+  "xpMultStreak": 1.0,
+  "xpMultGrade": 1.0,
+  "xpMultPersonalChip": 1.0,
+  "xpMultGlobalBonus": 0.0,
+  "xpMultPortalTeam": 1.0,
+  "xpToday": 0,
+  "xpThisWeek": 0,
+  "selectedTitle": "",
+  "selectedTitles": [],
+  "unlockedTitles": [],
+  "expertises": [],
+  "winsTotal": 0,
+  "skillStreak": 0,
+  "winRate": 0.0,
+  "pokedexCount": 0,
+  "pokedexTotal": 0,
+  "pokedexPercentage": 0.0,
+  "tokens": 0,
+  "eventsParticipated": 0,
+  "eventsTotalScore": 0,
+  "arenaWins": 0,
+  "arenaAttemptsOnyx": 0,
+  "arenaAttemptsTotal": 0,
+  "parcoursCompleted": 0,
+  "parcoursAvailable": 0,
+  "parcoursFinished": 0,
+  "parcoursAttempts": 0,
+  "parcoursScore": 0,
+  "pokekartQuickCups": 0,
+  "pokekartRankedCups": 0,
+  "carddexObtained": 0,
+  "carddexSeen": 0,
+  "carddexGraded": 0,
+  "carddexAverageGrade": 0.0,
+  "questsCompletedTotal": 0,
+  "ephemeralQuestsCompleted": 0,
+  "storyProgressMain": 0.0,
+  "storyProgressSecondary": 0.0,
+  "storyProgressTotal": 0.0,
+  "roleIndex": 0,
+  "battlePassXp": 0,
+  "bpRewards": [],
+  "bpClaims": [],
+  "titleMilestones": [],
+  "dailyQuestsCompleted": [],
+  "monthlyQuestsCompleted": [],
+  "lastDailyReset": 0,
+  "lastMonthlyReset": 0,
+  "dailyQuestsCompletedCount": 0,
+  "dailyQuestsTotal": 4,
+  "weeklyQuestsCompletedCount": 0,
+  "weeklyQuestsTotal": 3,
+  "badgesObtained": 0,
+  "badgesTotal": 8,
+  "badges": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "c4GracePeriod": 0,
+  "c4RegisteredTeam": "",
+  "onyx_os_initialized": false,
+  "onyx_initialized_without_quest": false,
+  "onyx_tour_completed": false,
+  "gender": "",
+  "trainer_sprite": "unknown.png",
+  "onboarding_step": -1,
+  "officialArenas": [],
+  "wonArenas": [],
+  "allowedArenas": [],
+  "arenaRequestStatuses": {},
+  "onboardingCompleted": false,
+  "acceptedRulesVersion": 0,
+  "hideWelcomeScreen": false,
+  "tutorialCompleted": true,
+  "lastBackendSync": 0,
+  "backendConnected": false,
+  "appPermissions": {},
+  "favoriteApps": [],
+  "hiddenApps": [],
+  "contacts": [],
+  "localNotes": [],
+  "foundNotes": [],
+  "structureNotesOwner": "",
+  "shinyHunt": {
+    "activeHunts": [],
+    "historyHunts": [],
+    "favoriteHuntIds": [],
+    "hudEnabled": true,
+    "defaultBaseRate": 4096
+  },
+  "currentSong": "",
+  "musicPlaying": false,
+  "musicVolume": 70,
+  "cryptoBalances": {},
+  "cryptoHistory": [],
+  "appStates": {
+    "CRYPTO": {
+      "unlocked": true,
+      "installed": true
+    },
+    "SCHOOL": {
+      "unlocked": true,
+      "installed": true
+    },
+    "SIGNAL_DETECTOR": {
+      "unlocked": false,
+      "installed": false
+    },
+    "ARENA_MY_ARENAS": {
+      "unlocked": true,
+      "installed": false
+    },
+    "PHONE": {
+      "unlocked": true,
+      "installed": true
+    },
+    "SETTINGS": {
+      "unlocked": true,
+      "installed": true
+    },
+    "ARENAS_STRUCTURES": {
+      "unlocked": false,
+      "installed": false
+    },
+    "ARENA_COMMUNITY": {
+      "unlocked": true,
+      "installed": false
+    },
+    "SHOP": {
+      "unlocked": false,
+      "installed": false
+    },
+    "NOTES": {
+      "unlocked": true,
+      "installed": false
+    },
+    "MAIL": {
+      "unlocked": true,
+      "installed": true
+    },
+    "COMMUNITY": {
+      "unlocked": false,
+      "installed": false
+    },
+    "SHINY_HUNT": {
+      "unlocked": true,
+      "installed": false
+    },
+    "DONJONS_HELPER": {
+      "unlocked": false,
+      "installed": false
+    },
+    "WIKI": {
+      "unlocked": true,
+      "installed": false
+    },
+    "ONYX": {
+      "unlocked": true,
+      "installed": true
+    },
+    "MUSIC": {
+      "unlocked": false,
+      "installed": false
+    },
+    "ARENA_OFFICIAL": {
+      "unlocked": true,
+      "installed": false
+    },
+    "GALLERY": {
+      "unlocked": true,
+      "installed": true
+    },
+    "PORTAL_TEAMS": {
+      "unlocked": false,
+      "installed": false
+    },
+    "POKE_APPS": {
+      "unlocked": true,
+      "installed": true
+    },
+    "MAPS": {
+      "unlocked": true,
+      "installed": true
+    },
+    "SMS": {
+      "unlocked": true,
+      "installed": true
+    },
+    "CALENDAR": {
+      "unlocked": true,
+      "installed": true
+    },
+    "TWITTER": {
+      "unlocked": true,
+      "installed": true
+    }
+  },
+  "lockedPhoneAppsMigrationVersion": 1,
+  "wikiPhoneLockMigrationVersion": 4,
+  "defaultDockAppsMigrationVersion": 1,
+  "homeLayout": {
+    "schemaVersion": 1,
+    "revision": 0,
+    "updatedAtMs": 1790147605544,
+    "dock": [
+      "SMS",
+      "PHONE",
+      "TWITTER",
+      "MAPS"
+    ],
+    "pages": [
+      [
+        "SETTINGS",
+        "ONYX",
+        "GALLERY",
+        "MAIL",
+        "CALENDAR",
+        "SCHOOL",
+        "CRYPTO",
+        "POKE_APPS"
+      ]
+    ],
+    "dirty": true
+  },
+  "onyxDesktopLayout": {
+    "schemaVersion": 1,
+    "revision": 0,
+    "updatedAtMs": 0,
+    "dock": [],
+    "desktopPages": [],
+    "dirty": false
+  }
+}

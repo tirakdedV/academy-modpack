@@ -1,0 +1,12 @@
+name = "Tab Tweaks"
+filename = "tabtweaks-1.5.9+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6877/626/tabtweaks-1.5.9%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "38a1798e0ea3c6cd75dfd64339cf13ad6686a598"
+
+[update.curseforge]
+file-id = 6877626
+project-id = 1091949

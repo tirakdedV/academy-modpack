@@ -1,0 +1,12 @@
+name = "Desired Servers"
+filename = "desiredservers-fabric-1.21.1-1.6.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6013/347/desiredservers-fabric-1.21.1-1.6.0.jar"
+hash-format = "sha1"
+hash = "b47512ba3c9c597f4c4fb59ab5761c58b463a0ac"
+
+[update.curseforge]
+file-id = 6013347
+project-id = 397292

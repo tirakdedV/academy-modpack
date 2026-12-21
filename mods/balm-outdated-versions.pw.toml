@@ -1,0 +1,12 @@
+name = "Balm (Outdated Versions)"
+filename = "balm-fabric-1.21.1-21.0.49.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6841/887/balm-fabric-1.21.1-21.0.49.jar"
+hash-format = "sha1"
+hash = "251e105b6541c89e69c8bb83c633bd5da3145ffd"
+
+[update.curseforge]
+file-id = 6841887
+project-id = 500525

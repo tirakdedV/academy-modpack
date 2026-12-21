@@ -1,0 +1,12 @@
+name = "Legendary Tooltips [Fabric]"
+filename = "LegendaryTooltips-1.21.1-fabric-1.5.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6400/658/LegendaryTooltips-1.21.1-fabric-1.5.5.jar"
+hash-format = "sha1"
+hash = "d2a47d7bfdf8008bdb98aa03bc94087be4078a07"
+
+[update.curseforge]
+file-id = 6400658
+project-id = 542478

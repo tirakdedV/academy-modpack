@@ -1,0 +1,12 @@
+name = "Sparkle"
+filename = "sparkle-3.1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6427/377/sparkle-3.1.0.jar"
+hash-format = "sha1"
+hash = "1d38500c699e90fe017a93f70368251e826b58a7"
+
+[update.curseforge]
+file-id = 6427377
+project-id = 580714

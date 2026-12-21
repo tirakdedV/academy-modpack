@@ -1,0 +1,12 @@
+name = "Sooty Chimneys"
+filename = "sootychimneys-fabric-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6253/922/sootychimneys-fabric-1.3.2.jar"
+hash-format = "sha1"
+hash = "16d90e080a1da490ab08e2fc5ec63c74306d2f8f"
+
+[update.curseforge]
+file-id = 6253922
+project-id = 634005

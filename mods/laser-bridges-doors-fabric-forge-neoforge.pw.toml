@@ -1,0 +1,12 @@
+name = "Laser Bridges & Doors [Fabric/Forge/NeoForge]"
+filename = "laserbridges-1.21.1-fabric-5.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7150/35/laserbridges-1.21.1-fabric-5.3.jar"
+hash-format = "sha1"
+hash = "b2e97ff483c47231ce6ca202cb83a6e8daf45136"
+
+[update.curseforge]
+file-id = 7150035
+project-id = 776337

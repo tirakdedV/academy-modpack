@@ -1,0 +1,12 @@
+name = "Title Tweaks"
+filename = "titletweaks-1.1.5+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6663/237/titletweaks-1.1.5%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "e3c08cfce56aa2ad6fd3213a457340ac2c853faa"
+
+[update.curseforge]
+file-id = 6663237
+project-id = 1093171

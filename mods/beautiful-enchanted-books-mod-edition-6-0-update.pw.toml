@@ -1,0 +1,12 @@
+name = "Beautiful Enchanted Books [MOD EDITION] | 6.0 UPDATE!"
+filename = "BEB-Fabric-1.21-5.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6726/135/BEB-Fabric-1.21-5.0.0.jar"
+hash-format = "sha1"
+hash = "cf54e35e8171dffdf65a6bc247e3feca9ce96def"
+
+[update.curseforge]
+file-id = 6726135
+project-id = 1083202

@@ -1,0 +1,12 @@
+name = "Tom's Simple Storage Knowlogy"
+filename = "tomsstorage_knowlogy-fabric-1.1.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6749/904/tomsstorage_knowlogy-fabric-1.1.1-1.21.1.jar"
+hash-format = "sha1"
+hash = "1f289114dcb7afb5b38df0f10867f40b3207305f"
+
+[update.curseforge]
+file-id = 6749904
+project-id = 1162880

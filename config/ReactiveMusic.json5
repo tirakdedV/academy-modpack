@@ -1,0 +1,17 @@
+{
+  "musicDelayLength2": "SONGPACK_DEFAULT",
+  "musicSwitchSpeed2": "SONGPACK_DEFAULT",
+  "debugModeEnabled": false,
+  "loadedUserSongpack": "PokeMusic v3.0 - Academy continuous",
+  "blacklistedDimensions": [],
+  "savedHomePositions": {
+    "saved": {
+      "field_1352": 34729.48485538823,
+      "field_1351": 124.5625,
+      "field_1350": -5493.303757988135
+    }
+  },
+  "soundsMuteMusic": [],
+  "soundsMuteMusicIgnoreDistance": [],
+  "hasForcedInitialVolume": true
+}

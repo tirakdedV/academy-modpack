@@ -1,0 +1,12 @@
+name = "FTB Library (Fabric)"
+filename = "ftb-library-fabric-2101.1.41.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10116/939/ftb-library-fabric-2101.1.41.jar"
+hash-format = "sha1"
+hash = "9f2bc313fc004131ceda5c81ef7d4f6e62681a56"
+
+[update.curseforge]
+file-id = 10116939
+project-id = 438495

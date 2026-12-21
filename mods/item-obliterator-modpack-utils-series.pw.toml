@@ -1,0 +1,12 @@
+name = "Item Obliterator (Modpack Utils Series)"
+filename = "Item_Obliterator-Fabric_Quilt-MC_1.21-3.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5424/645/Item_Obliterator-Fabric_Quilt-MC_1.21-3.1.1.jar"
+hash-format = "sha1"
+hash = "42202c67ef7166ffb5255ada7370b36c9d50110c"
+
+[update.curseforge]
+file-id = 5424645
+project-id = 835861

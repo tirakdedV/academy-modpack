@@ -1,0 +1,12 @@
+name = "OpenBlocks Elevator"
+filename = "elevatorid-fabric-1.21-1.11.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5552/108/elevatorid-fabric-1.21-1.11.1.jar"
+hash-format = "sha1"
+hash = "3f34470781f4b5cbeb1e83a259cceae616077b67"
+
+[update.curseforge]
+file-id = 5552108
+project-id = 250832

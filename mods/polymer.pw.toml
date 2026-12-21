@@ -1,0 +1,12 @@
+name = "Polymer"
+filename = "polymer-bundled-0.9.18+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5863/957/polymer-bundled-0.9.18%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "e41949296d4c51e5cbfae1c9a395eb4b97270f8b"
+
+[update.curseforge]
+file-id = 5863957
+project-id = 551890

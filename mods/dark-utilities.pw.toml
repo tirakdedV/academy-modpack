@@ -1,0 +1,12 @@
+name = "Dark Utilities"
+filename = "darkutils-fabric-1.21.1-21.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7336/65/darkutils-fabric-1.21.1-21.1.1.jar"
+hash-format = "sha1"
+hash = "8772d9cf6ac3b6f218ac4e0061af501b1a12a3b2"
+
+[update.curseforge]
+file-id = 7336065
+project-id = 242195

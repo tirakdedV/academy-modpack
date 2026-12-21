@@ -1,0 +1,16 @@
+{
+  "create_version": "31.0.2",
+  "internal": {
+    "did_present_welcome_screen": true
+  },
+  "loading": {
+    "disable_experimental_warning": false
+  },
+  "general": {
+    "force_betterx_world_type": true,
+    "betterx_overworld": false,
+    "betterx_nether": false,
+    "betterx_end": true
+  },
+  "modify_version": "31.0.2"
+}

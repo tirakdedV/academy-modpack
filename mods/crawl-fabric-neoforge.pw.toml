@@ -1,0 +1,12 @@
+name = "Crawl (Fabric/NeoForge)"
+filename = "crawl-0.14.9.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6518/852/crawl-0.14.9.jar"
+hash-format = "sha1"
+hash = "a4bb730d0fb33d4009ece873604d2e07d96a0a94"
+
+[update.curseforge]
+file-id = 6518852
+project-id = 314579

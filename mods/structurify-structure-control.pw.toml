@@ -1,0 +1,12 @@
+name = "Structurify - Structure Control"
+filename = "structurify-fabric-1.0.13+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6637/574/structurify-fabric-1.0.13%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "ad67e6f32f1b4e60c2ab3b106af2d2a99d42e6d8"
+
+[update.curseforge]
+file-id = 6637574
+project-id = 1087551

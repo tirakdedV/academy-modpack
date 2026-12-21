@@ -1,0 +1,12 @@
+name = "Delta Painting Edits"
+filename = "xercapaint-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8297/947/xercapaint-1.21.1-1.1.0.jar"
+hash-format = "sha1"
+hash = "faba40c5e49f7df32809acf966ca5b1b00bcb8a6"
+
+[update.curseforge]
+file-id = 8297947
+project-id = 1583936

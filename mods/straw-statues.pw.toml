@@ -1,0 +1,12 @@
+name = "Straw Statues"
+filename = "StrawStatues-v21.1.0-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5732/770/StrawStatues-v21.1.0-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "c048e25d69fbd8b1fd95efbcd9346fbfb0209047"
+
+[update.curseforge]
+file-id = 5732770
+project-id = 682564

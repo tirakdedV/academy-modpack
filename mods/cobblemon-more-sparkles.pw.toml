@@ -1,0 +1,12 @@
+name = "Cobblemon More Sparkles"
+filename = "MoreSparkles-1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7060/325/MoreSparkles-1.1.jar"
+hash-format = "sha1"
+hash = "0c5bfac649b4f47785370b9cdf5af29d508e4bd3"
+
+[update.curseforge]
+file-id = 7060325
+project-id = 1300858

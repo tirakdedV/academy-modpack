@@ -1,0 +1,12 @@
+name = "Wild Battle API"
+filename = "wild_battle_api-fabric-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7765/21/wild_battle_api-fabric-1.1.2.jar"
+hash-format = "sha1"
+hash = "ca156e0cc210162f30b3a4a0d5179984a5ceb242"
+
+[update.curseforge]
+file-id = 7765021
+project-id = 1478863

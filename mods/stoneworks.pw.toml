@@ -1,0 +1,12 @@
+name = "Stoneworks"
+filename = "Stoneworks-v21.1.0-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5731/745/Stoneworks-v21.1.0-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "4213f967f906ecf460837050b71517d5857c6f9f"
+
+[update.curseforge]
+file-id = 5731745
+project-id = 852663

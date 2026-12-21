@@ -1,0 +1,12 @@
+name = "Cobblemon Academy Integration"
+filename = "Academy-mc1.21.1-v2.4.1-fabric-2.4.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8938/473/Academy-mc1.21.1-v2.4.1-fabric-2.4.1.jar"
+hash-format = "sha1"
+hash = "9302349cb900f792881bb7b9308ec18e79120f8d"
+
+[update.curseforge]
+file-id = 8938473
+project-id = 1330130

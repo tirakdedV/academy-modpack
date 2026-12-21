@@ -1,0 +1,12 @@
+name = "Data Anchor"
+filename = "Data_Anchor-fabric-1.21.1-2.0.0.12.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6507/632/Data_Anchor-fabric-1.21.1-2.0.0.12.jar"
+hash-format = "sha1"
+hash = "b9f330ce87a5816abcb9e1c08f1c6f721dfd34c5"
+
+[update.curseforge]
+file-id = 6507632
+project-id = 1203668

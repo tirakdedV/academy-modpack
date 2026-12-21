@@ -1,0 +1,12 @@
+name = "Connectible Chains [Fabric]"
+filename = "connectiblechains-2.5.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6614/893/connectiblechains-2.5.4%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "ea9d45739c3bfc2b70759b0a2ff52d9bfeb14473"
+
+[update.curseforge]
+file-id = 6614893
+project-id = 415681

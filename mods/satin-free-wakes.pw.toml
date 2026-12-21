@@ -1,0 +1,12 @@
+name = "Satin Free Wakes"
+filename = "wakes-0.2.2-1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5628/324/wakes-0.2.2-1.21.jar"
+hash-format = "sha1"
+hash = "e420013b75b83b5e573ebc5be090c569693097f8"
+
+[update.curseforge]
+file-id = 5628324
+project-id = 1083776

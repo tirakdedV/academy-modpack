@@ -1,0 +1,12 @@
+name = "Moonlight Lib"
+filename = "moonlight-1.21-2.20.7-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6818/414/moonlight-1.21-2.20.7-fabric.jar"
+hash-format = "sha1"
+hash = "5e4caee16edb6b4bc103700e64a004fd421f76f1"
+
+[update.curseforge]
+file-id = 6818414
+project-id = 499980

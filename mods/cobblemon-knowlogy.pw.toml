@@ -1,0 +1,12 @@
+name = "Cobblemon Knowlogy"
+filename = "cobblemon_knowlogy-fabric-1.5.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6749/668/cobblemon_knowlogy-fabric-1.5.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "78db99506a73b48410a4189d3ff70e253b23e26a"
+
+[update.curseforge]
+file-id = 6749668
+project-id = 1144644

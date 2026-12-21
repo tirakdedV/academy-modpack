@@ -1,0 +1,12 @@
+name = "Faux Custom Entity Data"
+filename = "FauxCustomEntityData-fabric-1.21.1-13.0.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5623/810/FauxCustomEntityData-fabric-1.21.1-13.0.1.jar"
+hash-format = "sha1"
+hash = "bd2e38ab563d889675f138f0eaeb63f0bb7fbb79"
+
+[update.curseforge]
+file-id = 5623810
+project-id = 575305

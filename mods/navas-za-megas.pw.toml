@@ -1,0 +1,12 @@
+name = "Navas ZA Megas"
+filename = "zamega-fabric-1.8.1+1.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8851/814/zamega-fabric-1.8.1%2B1.8.jar"
+hash-format = "sha1"
+hash = "e9394b66221d605af62a7635ae177e398f4f6edf"
+
+[update.curseforge]
+file-id = 8851814
+project-id = 1452045

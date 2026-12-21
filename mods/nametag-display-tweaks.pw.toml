@@ -1,0 +1,12 @@
+name = "Nametag (Display) Tweaks"
+filename = "nametagtweaks-1.3.5+1.21-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5796/451/nametagtweaks-1.3.5%2B1.21-fabric.jar"
+hash-format = "sha1"
+hash = "2efc34c1f077679a8b13c98d18ee6f15ee7835b8"
+
+[update.curseforge]
+file-id = 5796451
+project-id = 1091700

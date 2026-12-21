@@ -1,0 +1,12 @@
+name = "Cobblemon"
+filename = "Cobblemon-fabric-1.8.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9341/852/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "587973321ae6d0762b38a2e19632f5cfdce7c2df"
+
+[update.curseforge]
+file-id = 9341852
+project-id = 687131

@@ -1,0 +1,12 @@
+name = "Deimos Lib"
+filename = "deimos-1.21.1-fabric-2.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6533/870/deimos-1.21.1-fabric-2.2.jar"
+hash-format = "sha1"
+hash = "0236edcb6acfe031c1acdf61df41c73308d5e744"
+
+[update.curseforge]
+file-id = 6533870
+project-id = 1158094

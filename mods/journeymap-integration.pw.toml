@@ -1,0 +1,12 @@
+name = "JourneyMap Integration"
+filename = "jmi-fabric-1.21.1-1.9.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6508/945/jmi-fabric-1.21.1-1.9.jar"
+hash-format = "sha1"
+hash = "ae64a8e65964e3f22999269a21350fecfdfc961d"
+
+[update.curseforge]
+file-id = 6508945
+project-id = 525447

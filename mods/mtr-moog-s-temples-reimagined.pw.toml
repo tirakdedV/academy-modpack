@@ -1,0 +1,12 @@
+name = "MTR - Moog's Temples Reimagined"
+filename = "MoogsTemplesReimagined-1.21-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7238/616/MoogsTemplesReimagined-1.21-1.0.3.jar"
+hash-format = "sha1"
+hash = "2fde9d386ad96bee7ba7fa86538d0e70773daca6"
+
+[update.curseforge]
+file-id = 7238616
+project-id = 1339737

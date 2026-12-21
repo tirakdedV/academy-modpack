@@ -1,0 +1,12 @@
+name = "Faithful 64x"
+filename = "Faithful 64x - Release 6.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5704/399/Faithful%2064x%20-%20Release%206.zip"
+hash-format = "sha1"
+hash = "303bf334a2d0015bde217526485ec977c8f81b7b"
+
+[update.curseforge]
+file-id = 5704399
+project-id = 419139

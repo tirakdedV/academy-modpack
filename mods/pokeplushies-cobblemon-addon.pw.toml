@@ -1,0 +1,12 @@
+name = "PokePlushies [Cobblemon Addon] "
+filename = "pokeplushies-1.8.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8827/197/pokeplushies-1.8.1.jar"
+hash-format = "sha1"
+hash = "49bb118e914084383885a9f5dfef0d74bdff50a0"
+
+[update.curseforge]
+file-id = 8827197
+project-id = 1417312

@@ -1,0 +1,12 @@
+name = "More Delight (Fabric)"
+filename = "moredelight-25.07.28-1.21-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6822/41/moredelight-25.07.28-1.21-fabric.jar"
+hash-format = "sha1"
+hash = "6d4d21bda61668af8c755902456e5ba482e37541"
+
+[update.curseforge]
+file-id = 6822041
+project-id = 964408

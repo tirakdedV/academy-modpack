@@ -1,0 +1,12 @@
+name = "Prickle"
+filename = "prickle-fabric-1.21.1-21.1.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6546/238/prickle-fabric-1.21.1-21.1.8.jar"
+hash-format = "sha1"
+hash = "02307f5bfa24829af9aaa9371107ce49649c3605"
+
+[update.curseforge]
+file-id = 6546238
+project-id = 1023259

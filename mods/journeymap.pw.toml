@@ -1,0 +1,12 @@
+name = "JourneyMap"
+filename = "journeymap-fabric-1.21.1-6.0.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8845/357/journeymap-fabric-1.21.1-6.0.8.jar"
+hash-format = "sha1"
+hash = "b669fbfc81431c0dab005fbc2ce4ac67e76dcc74"
+
+[update.curseforge]
+file-id = 8845357
+project-id = 32274

@@ -1,0 +1,12 @@
+name = "SimpleTMs: TMs and TRs for Cobblemon"
+filename = "SimpleTMs-fabric-2.3.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7315/804/SimpleTMs-fabric-2.3.2.jar"
+hash-format = "sha1"
+hash = "6cbf57d7239ad12d14b5458d2f792d7d07657140"
+
+[update.curseforge]
+file-id = 7315804
+project-id = 959184

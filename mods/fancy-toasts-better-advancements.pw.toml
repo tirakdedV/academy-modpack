@@ -1,0 +1,12 @@
+name = "Fancy Toasts | Better Advancements"
+filename = "fancytoasts-fabric-1.21.1-1.4.5.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7302/349/fancytoasts-fabric-1.21.1-1.4.5.1.jar"
+hash-format = "sha1"
+hash = "aa6e02bdbb5f40b7c1b3b97d2faca84c19e9746b"
+
+[update.curseforge]
+file-id = 7302349
+project-id = 1326436

@@ -1,0 +1,12 @@
+name = "Construction Wand (Fabric)"
+filename = "constructionwand-1.0.6+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5676/987/constructionwand-1.0.6%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "bd2df114a1b01737a2fd5b0d3a02c258422a7a8f"
+
+[update.curseforge]
+file-id = 5676987
+project-id = 1035665

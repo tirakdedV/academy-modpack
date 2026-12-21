@@ -1,0 +1,12 @@
+name = "Sound​s"
+filename = "sounds-2.4.13.1+lts+1.21.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6803/823/sounds-2.4.13.1%2Blts%2B1.21.1%2Bfabric.jar"
+hash-format = "sha1"
+hash = "8d67ef4df4824ea4d1e4b095fada449c4ff4f74c"
+
+[update.curseforge]
+file-id = 6803823
+project-id = 925889

@@ -1,0 +1,12 @@
+name = "Cobblemon Firework Capsules"
+filename = "fireworkcapsules-fabric-2.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8928/919/fireworkcapsules-fabric-2.2.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "615486b0e7df295f58b31f373474e12cce5b4232"
+
+[update.curseforge]
+file-id = 8928919
+project-id = 1236675

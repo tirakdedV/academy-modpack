@@ -1,0 +1,12 @@
+name = "Oh The Biomes We've Gone"
+filename = "Oh-The-Biomes-Weve-Gone-Fabric-2.4.6.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6884/280/Oh-The-Biomes-Weve-Gone-Fabric-2.4.6.jar"
+hash-format = "sha1"
+hash = "5e05b4d3868bb0e3c1eac63d948ab4245620687e"
+
+[update.curseforge]
+file-id = 6884280
+project-id = 1070751

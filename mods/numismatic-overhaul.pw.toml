@@ -1,0 +1,12 @@
+name = "Numismatic Overhaul"
+filename = "numismatic-overhaul-0.3.5+1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7019/285/numismatic-overhaul-0.3.5%2B1.21.jar"
+hash-format = "sha1"
+hash = "58b63790cf9c256128b8ebceec5b01f454e64450"
+
+[update.curseforge]
+file-id = 7019285
+project-id = 568316

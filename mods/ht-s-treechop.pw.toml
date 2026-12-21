@@ -1,0 +1,12 @@
+name = "HT's TreeChop"
+filename = "TreeChop-1.21.1-fabric-0.19.3a.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6258/834/TreeChop-1.21.1-fabric-0.19.3a.jar"
+hash-format = "sha1"
+hash = "5de6dcf55b594733fa3626b3037af3395aa77eec"
+
+[update.curseforge]
+file-id = 6258834
+project-id = 421377

@@ -1,0 +1,12 @@
+name = "Item Zoomer"
+filename = "itemzoomer-1.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6432/272/itemzoomer-1.1.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "d43028d5f2ce37bd0321553e8d1e9270ac1bff86"
+
+[update.curseforge]
+file-id = 6432272
+project-id = 1233458

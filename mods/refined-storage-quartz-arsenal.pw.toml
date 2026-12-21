@@ -1,0 +1,12 @@
+name = "Refined Storage - Quartz Arsenal"
+filename = "refinedstorage-quartz-arsenal-fabric-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8103/100/refinedstorage-quartz-arsenal-fabric-1.0.8.jar"
+hash-format = "sha1"
+hash = "3f8730e3b57c0a26eb872cb8217f51312b48c3ae"
+
+[update.curseforge]
+file-id = 8103100
+project-id = 1230483

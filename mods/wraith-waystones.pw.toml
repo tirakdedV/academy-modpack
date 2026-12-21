@@ -1,0 +1,12 @@
+name = "Wraith Waystones"
+filename = "wraith-waystones-3.3.4+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5798/771/wraith-waystones-3.3.4%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "9e9caa7187a37a76a75ee442c75ad9f3886f4e80"
+
+[update.curseforge]
+file-id = 5798771
+project-id = 410902

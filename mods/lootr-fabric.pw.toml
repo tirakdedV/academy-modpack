@@ -1,0 +1,12 @@
+name = "Lootr (Fabric)"
+filename = "lootr-fabric-1.21-1.10.35.91.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6354/237/lootr-fabric-1.21-1.10.35.91.jar"
+hash-format = "sha1"
+hash = "deed5cd22dd52dfdffbaa46d6fe600bdb7b84b73"
+
+[update.curseforge]
+file-id = 6354237
+project-id = 615106

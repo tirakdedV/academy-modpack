@@ -1,0 +1,12 @@
+name = "Rechiseled"
+filename = "rechiseled-1.1.6b-fabric-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5663/507/rechiseled-1.1.6b-fabric-mc1.21.jar"
+hash-format = "sha1"
+hash = "52b6b71438413f38ba873813773d18d5a870df94"
+
+[update.curseforge]
+file-id = 5663507
+project-id = 558998

@@ -1,0 +1,12 @@
+name = "Stohun's Vanity Collection"
+filename = "stohuns_vanity_collection-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7076/963/stohuns_vanity_collection-1.0.0.jar"
+hash-format = "sha1"
+hash = "01ba46855d8ae10d3edfe59ce7b60edef8dcd59e"
+
+[update.curseforge]
+file-id = 7076963
+project-id = 1360604

@@ -1,0 +1,12 @@
+name = "Nature's Compass"
+filename = "NaturesCompass-1.21.1-2.2.7-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5756/913/NaturesCompass-1.21.1-2.2.7-fabric.jar"
+hash-format = "sha1"
+hash = "c705431dd94ae496fb527a4c36855c86fd8ef987"
+
+[update.curseforge]
+file-id = 5756913
+project-id = 252848

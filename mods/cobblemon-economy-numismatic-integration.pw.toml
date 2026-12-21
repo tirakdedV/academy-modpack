@@ -1,0 +1,12 @@
+name = "Cobblemon Economy Numismatic Integration"
+filename = "Cobblemon-Economy-Numismatic-Client-Visuals-1.0.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8948/642/Cobblemon-Economy-Numismatic-Client-Visuals-1.0.5%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "9121a120a990050633f2aa6fcfc552b530444584"
+
+[update.curseforge]
+file-id = 8948642
+project-id = 1598328

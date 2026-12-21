@@ -1,0 +1,12 @@
+name = "Better Compatibility Checker"
+filename = "BetterCompatibilityChecker-fabric-21.1.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5711/702/BetterCompatibilityChecker-fabric-21.1.0%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "70bb97ba07f4b4ddba5e903c3c8c5c24daede3ca"
+
+[update.curseforge]
+file-id = 5711702
+project-id = 551894

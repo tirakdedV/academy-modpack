@@ -1,0 +1,12 @@
+name = "Puzzles Lib"
+filename = "PuzzlesLib-v21.1.39-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7140/308/PuzzlesLib-v21.1.39-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "28c3b80d60d4f89ae334970e0ed609cd0dba7374"
+
+[update.curseforge]
+file-id = 7140308
+project-id = 495476

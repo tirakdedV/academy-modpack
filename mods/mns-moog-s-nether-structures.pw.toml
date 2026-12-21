@@ -1,0 +1,12 @@
+name = "MNS - Moog's Nether Structures"
+filename = "MoogsNetherStructures-1.21-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7228/566/MoogsNetherStructures-1.21-2.0.1.jar"
+hash-format = "sha1"
+hash = "e0328d451b734a851a96bb1190427836fb6886c9"
+
+[update.curseforge]
+file-id = 7228566
+project-id = 967466

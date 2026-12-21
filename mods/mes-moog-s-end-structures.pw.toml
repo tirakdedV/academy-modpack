@@ -1,0 +1,12 @@
+name = "MES - Moog's End Structures"
+filename = "MoogsEndStructures-1.21-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7257/822/MoogsEndStructures-1.21-2.0.0.jar"
+hash-format = "sha1"
+hash = "141058406bc15b7304400913688b1649f06ddcf8"
+
+[update.curseforge]
+file-id = 7257822
+project-id = 892382

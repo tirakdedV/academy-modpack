@@ -1,0 +1,12 @@
+name = "Factory API"
+filename = "FactoryAPI-1.21.1-2.2.3.2518.0-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6446/794/FactoryAPI-1.21.1-2.2.3.2518.0-fabric.jar"
+hash-format = "sha1"
+hash = "69186093778bf6670573607154086d48d845aa48"
+
+[update.curseforge]
+file-id = 6446794
+project-id = 704136

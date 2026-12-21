@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "academy_pack_guard",
+  "version": "1.0.0",
+  "name": "Academy Pack Guard",
+  "description": "Vérifie que les joueurs ont le modpack Cobblemon Academy à jour (launcher Prism) et les prévient des mises à jour.",
+  "authors": ["Academy"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["fr.academy.packguard.PackGuard"],
+    "client": ["fr.academy.packguard.PackGuardClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "fabric-api": "*", "java": ">=21" }
+}

@@ -1,0 +1,9 @@
+{
+  "shouldGiveLevels": false,
+  "baseXP": 1.0,
+  "baseLevels": 1,
+  "enableDailyCap": false,
+  "dailyXpCap": 1000,
+  "dailyLevelCap": 5,
+  "xpFromPlayerBattles": false
+}

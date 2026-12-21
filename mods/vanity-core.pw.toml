@@ -1,0 +1,12 @@
+name = "Vanity: Core"
+filename = "vanity-fabric-1.21.1-5.0.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5957/579/vanity-fabric-1.21.1-5.0.2.jar"
+hash-format = "sha1"
+hash = "22809baaf880fb65322469f71b011fe650bdc32e"
+
+[update.curseforge]
+file-id = 5957579
+project-id = 548155

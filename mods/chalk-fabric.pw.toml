@@ -1,0 +1,12 @@
+name = "Chalk (Fabric)"
+filename = "chalk-2.2.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5704/38/chalk-2.2.5%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "ec66cf3d0218440192294d41f51528f4b3c8d757"
+
+[update.curseforge]
+file-id = 5704038
+project-id = 535541

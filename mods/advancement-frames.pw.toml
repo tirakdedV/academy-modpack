@@ -1,0 +1,12 @@
+name = "Advancement Frames"
+filename = "advancementframes-1.21-2.2.9-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5829/751/advancementframes-1.21-2.2.9-fabric.jar"
+hash-format = "sha1"
+hash = "01d01b0fe790cf1144054a1645843ca41804fae8"
+
+[update.curseforge]
+file-id = 5829751
+project-id = 556795

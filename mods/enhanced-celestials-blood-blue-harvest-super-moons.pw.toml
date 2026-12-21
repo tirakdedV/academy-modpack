@@ -1,0 +1,12 @@
+name = "Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons"
+filename = "Enhanced-Celestials-Fabric-1.21.1-6.0.2.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7093/305/Enhanced-Celestials-Fabric-1.21.1-6.0.2.5.jar"
+hash-format = "sha1"
+hash = "356355f30b7f3e78cec8ec86800f52c30851436f"
+
+[update.curseforge]
+file-id = 7093305
+project-id = 438447

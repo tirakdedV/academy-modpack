@@ -1,0 +1,12 @@
+name = "Better Climbing"
+filename = "better_climbing-fabric-3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/4589/736/better_climbing-fabric-3.jar"
+hash-format = "sha1"
+hash = "b1a140b8854042c001906d7a9db2680709c4f5d6"
+
+[update.curseforge]
+file-id = 4589736
+project-id = 655619

@@ -1,0 +1,12 @@
+name = "No More Pop-ups"
+filename = "no-more-popups-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6872/236/no-more-popups-1.0.2.jar"
+hash-format = "sha1"
+hash = "6399af872c7eb859f758bacdeaed19dec55297f0"
+
+[update.curseforge]
+file-id = 6872236
+project-id = 1320088

@@ -1,0 +1,12 @@
+name = "Architectury API"
+filename = "architectury-13.0.12-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9608/862/architectury-13.0.12-fabric.jar"
+hash-format = "sha1"
+hash = "40207f77dcce4b19e64d2ad8ec53ecdf53147278"
+
+[update.curseforge]
+file-id = 9608862
+project-id = 419699

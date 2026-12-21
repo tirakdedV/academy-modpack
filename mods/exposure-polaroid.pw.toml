@@ -1,0 +1,12 @@
+name = "Exposure: Polaroid"
+filename = "exposure_polaroid-fabric-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6566/397/exposure_polaroid-fabric-1.21.1-1.1.2.jar"
+hash-format = "sha1"
+hash = "78cefcae5272901b225a1da422a5876c303de449"
+
+[update.curseforge]
+file-id = 6566397
+project-id = 1207005

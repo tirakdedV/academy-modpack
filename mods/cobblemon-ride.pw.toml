@@ -1,0 +1,12 @@
+name = "Cobblemon Ride+"
+filename = "cobblemon-ride-plus-fabric-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10074/396/cobblemon-ride-plus-fabric-1.4.2.jar"
+hash-format = "sha1"
+hash = "b18134fcbffca8aa829055be1bcbe09db49c50b3"
+
+[update.curseforge]
+file-id = 10074396
+project-id = 1712082

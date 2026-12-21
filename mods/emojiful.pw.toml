@@ -1,0 +1,12 @@
+name = "Emojiful"
+filename = "Emojiful-Fabric-1.21-5.2.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6630/127/Emojiful-Fabric-1.21-5.2.1.jar"
+hash-format = "sha1"
+hash = "c8fd49ae88d4c1699f19cde62ef2e6d9d5ce8921"
+
+[update.curseforge]
+file-id = 6630127
+project-id = 284324

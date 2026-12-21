@@ -1,0 +1,12 @@
+name = "Chat Animation [Smooth Chat]"
+filename = "chatanimation-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5501/783/chatanimation-1.0.6.jar"
+hash-format = "sha1"
+hash = "1fac1afe2e82f57be516d94f8b5e85db882653ba"
+
+[update.curseforge]
+file-id = 5501783
+project-id = 892086

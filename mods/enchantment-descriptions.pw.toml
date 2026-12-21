@@ -1,0 +1,12 @@
+name = "Enchantment Descriptions"
+filename = "enchdesc-fabric-1.21.1-21.1.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6910/373/enchdesc-fabric-1.21.1-21.1.8.jar"
+hash-format = "sha1"
+hash = "e436541b44c98b8bb0e8b8760eaad3dc482fdf52"
+
+[update.curseforge]
+file-id = 6910373
+project-id = 250419

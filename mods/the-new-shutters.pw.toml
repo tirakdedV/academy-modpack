@@ -1,0 +1,12 @@
+name = "The New Shutters"
+filename = "shutter-2.1.2-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6103/351/shutter-2.1.2-fabric-1.21.1.jar"
+hash-format = "sha1"
+hash = "1099011cc8f29f7408a2cf568341336f89c4c947"
+
+[update.curseforge]
+file-id = 6103351
+project-id = 714019

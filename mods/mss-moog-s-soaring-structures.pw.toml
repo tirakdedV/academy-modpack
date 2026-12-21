@@ -1,0 +1,12 @@
+name = "MSS - Moog's Soaring Structures"
+filename = "MoogsSoaringStructures-1.21-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7132/460/MoogsSoaringStructures-1.21-2.0.0.jar"
+hash-format = "sha1"
+hash = "2bd48d0ffa02cf251c7c5f1ad2ddd4b0695ea10c"
+
+[update.curseforge]
+file-id = 7132460
+project-id = 1040210

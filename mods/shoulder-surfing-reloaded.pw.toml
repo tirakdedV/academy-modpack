@@ -1,0 +1,12 @@
+name = "Shoulder Surfing Reloaded"
+filename = "ShoulderSurfing-Fabric-1.21.1-4.17.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7308/651/ShoulderSurfing-Fabric-1.21.1-4.17.1.jar"
+hash-format = "sha1"
+hash = "23e9cea781f6583baa55bd50bbc5f6a716713705"
+
+[update.curseforge]
+file-id = 7308651
+project-id = 243190

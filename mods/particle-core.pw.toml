@@ -1,0 +1,12 @@
+name = "Particle Core"
+filename = "particle_core-0.2.4+1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5577/327/particle_core-0.2.4%2B1.21.jar"
+hash-format = "sha1"
+hash = "c3bdbe71d48559f89651ee2b88928f911a68eebd"
+
+[update.curseforge]
+file-id = 5577327
+project-id = 985426

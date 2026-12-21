@@ -1,0 +1,12 @@
+name = "Collective"
+filename = "collective-1.21.1-8.40.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8940/150/collective-1.21.1-8.40.jar"
+hash-format = "sha1"
+hash = "f32e8ccf56cbd8f9f64f265364fd3d255489d2e9"
+
+[update.curseforge]
+file-id = 8940150
+project-id = 342584

@@ -1,0 +1,12 @@
+name = "Effectual"
+filename = "effectual-1.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6721/760/effectual-1.1.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "4c4b50d1ea8810f50934757a5f0dfc3a49d9d775"
+
+[update.curseforge]
+file-id = 6721760
+project-id = 1171658

@@ -1,0 +1,12 @@
+name = "Another Furniture"
+filename = "another_furniture-fabric-4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7144/812/another_furniture-fabric-4.0.1.jar"
+hash-format = "sha1"
+hash = "33523fdae17c824893236ee516cbc3d606082299"
+
+[update.curseforge]
+file-id = 7144812
+project-id = 610492

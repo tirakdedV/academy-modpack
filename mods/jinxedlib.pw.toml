@@ -1,0 +1,12 @@
+name = "JinxedLib"
+filename = "jinxedlib-fabric-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6727/690/jinxedlib-fabric-1.21.1-1.0.4.jar"
+hash-format = "sha1"
+hash = "0fe607e01e200b1a2031264b0b198f7a54fc56b5"
+
+[update.curseforge]
+file-id = 6727690
+project-id = 1203401

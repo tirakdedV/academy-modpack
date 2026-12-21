@@ -1,0 +1,12 @@
+name = "BCLib: Remastered"
+filename = "BCLibRemastered-31.0.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10143/457/BCLibRemastered-31.0.2.jar"
+hash-format = "sha1"
+hash = "1450d840fb8da4981a10fb1994141d53864f2d02"
+
+[update.curseforge]
+file-id = 10143457
+project-id = 1501730

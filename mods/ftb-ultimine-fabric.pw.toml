@@ -1,0 +1,12 @@
+name = "FTB Ultimine (Fabric)"
+filename = "ftb-ultimine-fabric-2101.1.16.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10133/109/ftb-ultimine-fabric-2101.1.16.jar"
+hash-format = "sha1"
+hash = "7f95cb7b5af546788904a4a30c320e88954ce425"
+
+[update.curseforge]
+file-id = 10133109
+project-id = 448231

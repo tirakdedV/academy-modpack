@@ -1,0 +1,12 @@
+name = "Farmer's Cutting: Oh The Biomes We've Gone"
+filename = "farmers-cutting-oh-the-biomes-weve-gone-1.21.1-2.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6274/102/farmers-cutting-oh-the-biomes-weve-gone-1.21.1-2.1-fabric.jar"
+hash-format = "sha1"
+hash = "b5642f47b1e12c3eed444d28cd185436853d3f35"
+
+[update.curseforge]
+file-id = 6274102
+project-id = 1094819

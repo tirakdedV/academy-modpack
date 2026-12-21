@@ -1,0 +1,12 @@
+name = "WITS (What Is This Structure?)"
+filename = "wits-1.3.0+1.21-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5426/238/wits-1.3.0%2B1.21-fabric.jar"
+hash-format = "sha1"
+hash = "0468dd92e37250a0635c5ec1bded35e46083fe27"
+
+[update.curseforge]
+file-id = 5426238
+project-id = 909375

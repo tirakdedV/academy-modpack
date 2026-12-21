@@ -1,0 +1,12 @@
+name = "Tom's Simple Storage Mod (Fabric)"
+filename = "toms_storage_fabric-1.21-2.2.4.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7397/760/toms_storage_fabric-1.21-2.2.4.jar"
+hash-format = "sha1"
+hash = "bc647d6b9bf0e0176851b2e3304760256607a0b0"
+
+[update.curseforge]
+file-id = 7397760
+project-id = 396826

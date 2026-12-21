@@ -1,0 +1,12 @@
+name = "ATi Structures"
+filename = "ATi Structures V1.4.2 (1.21+).jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6726/991/ATi%20Structures%20V1.4.2%20%281.21%2B%29.jar"
+hash-format = "sha1"
+hash = "55e65defa530b0e0d73203ed17bd2b5945ba2cda"
+
+[update.curseforge]
+file-id = 6726991
+project-id = 964608

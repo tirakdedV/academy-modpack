@@ -1,0 +1,12 @@
+name = "Let's Parkour"
+filename = "letsparkour-1.21.1-1.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5609/603/letsparkour-1.21.1-1.8.jar"
+hash-format = "sha1"
+hash = "92cb439338f4de6ec69a0b8a65b55878bc77a4ac"
+
+[update.curseforge]
+file-id = 5609603
+project-id = 1048375

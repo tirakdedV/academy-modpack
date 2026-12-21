@@ -1,0 +1,12 @@
+name = "Emotecraft (Fabric)"
+filename = "emotecraft-for-MC1.21.1-2.4.12-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6941/988/emotecraft-for-MC1.21.1-2.4.12-fabric.jar"
+hash-format = "sha1"
+hash = "9be2a237e27f20d2d00f0036a8be53d7d66c5df5"
+
+[update.curseforge]
+file-id = 6941988
+project-id = 397809

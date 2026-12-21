@@ -1,0 +1,12 @@
+name = "Athena"
+filename = "athena-fabric-1.21-4.0.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6669/523/athena-fabric-1.21-4.0.2.jar"
+hash-format = "sha1"
+hash = "d79183521f9bcb043ebdc6438f1987e46c12a067"
+
+[update.curseforge]
+file-id = 6669523
+project-id = 841890

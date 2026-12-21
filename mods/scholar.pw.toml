@@ -1,0 +1,12 @@
+name = "Scholar"
+filename = "scholar-fabric-1.21.1-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6334/925/scholar-fabric-1.21.1-1.1.4.jar"
+hash-format = "sha1"
+hash = "1244aca67ddfaf8362df662c7410070acaf962c3"
+
+[update.curseforge]
+file-id = 6334925
+project-id = 961802

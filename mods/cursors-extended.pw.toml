@@ -1,0 +1,12 @@
+name = "Cursors Extended"
+filename = "minecraft-cursor-fabric-3.10.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6902/469/minecraft-cursor-fabric-3.10.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "70739c9ab84d651cfe1534764035a9e0130a2605"
+
+[update.curseforge]
+file-id = 6902469
+project-id = 1184736

@@ -1,0 +1,12 @@
+name = "Particle Rain"
+filename = "particle-rain-3.0.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6015/282/particle-rain-3.0.5.jar"
+hash-format = "sha1"
+hash = "f8671077c4ef8168444c7908e62208cc327513bc"
+
+[update.curseforge]
+file-id = 6015282
+project-id = 421897

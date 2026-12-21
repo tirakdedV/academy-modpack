@@ -1,0 +1,12 @@
+name = "Necronomicon API"
+filename = "Necronomicon-Fabric-1.6.0+1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5772/684/Necronomicon-Fabric-1.6.0%2B1.21.jar"
+hash-format = "sha1"
+hash = "b6ac70d9ecac570f56e75db81d8281976fea1357"
+
+[update.curseforge]
+file-id = 5772684
+project-id = 586157

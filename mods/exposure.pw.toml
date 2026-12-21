@@ -1,0 +1,12 @@
+name = "Exposure"
+filename = "exposure-fabric-1.21.1-1.9.11.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7033/926/exposure-fabric-1.21.1-1.9.11.jar"
+hash-format = "sha1"
+hash = "36e156089ca998a0897cda6ef23bfc7124a63874"
+
+[update.curseforge]
+file-id = 7033926
+project-id = 871755
