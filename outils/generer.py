@@ -15,7 +15,7 @@ MC, FABRIC = "1.21.1", "0.18.4"
 LIMITE = 95 * 1024 * 1024        # GitHub refuse les fichiers de plus de 100 Mo
 
 # Dossiers de l'instance copiés tels quels dans le pack
-DOSSIERS = ["mods", "resourcepacks", "shaderpacks", "config", "defaultconfigs", "defaults", "global_packs", "emotes"]
+DOSSIERS = ["mods", "resourcepacks", "shaderpacks", "config", "defaultconfigs", "defaults", "global_packs", "emotes", "journeymap"]
 # Fichiers/dossiers jamais copiés (personnels ou temporaires)
 EXCLUS = [r"^config/academy_clicker/", r"/\.archive-unpack/", r"\.bak$", r"\.log$", r"(^|/)desktop\.ini$",
           r"(^|/)Thumbs\.db$", r"^config\.zip$", r"^config/academy-pack/",

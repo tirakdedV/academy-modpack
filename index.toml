@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "2df2bd7011e87351e2e3e296ddb7f2520270a76160f95b2d64b337167294f28c"
+hash = "00251bee1d03f658c2324926785a996dd040dff16bf993b2c520a20edbba72c8"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3229,6 +3229,238 @@ hash = "2ceeaef18b086cf99bd30430a0909c5f746f41fdddf88f34555dbb72e3f7a5eb"
 [[files]]
 file = "emotes/cool sit.emotecraft"
 hash = "b7fc49d00052854631db398dd8a80e7d8669eded5394906cf264f1b7a407005d"
+
+[[files]]
+file = "journeymap/config/6.0/addons/addon.cobblemon.config"
+hash = "76ee99a0f14a388d2ec1cb17dfcf9cfd0f5cb26b94fcfe40777be7b75bbaec21"
+
+[[files]]
+file = "journeymap/config/6.0/addons/addon.fwaystones.config"
+hash = "5f0eae07d095100c9f94ee30877e5271461f9dbb537951b0e0787ed88746840d"
+
+[[files]]
+file = "journeymap/config/6.0/addons/addon.seasonhud.config"
+hash = "60be4f9c681790e6c64375fee4ccffdd8f1f01c3147741525b7224627c902c10"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.core.config"
+hash = "c86234663d47a346767868c8dc29c3cbb264fb9bafcac158d5132215d240e2b7"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.fullmap.config"
+hash = "a5c202f3e2227bfa3c2b399bae06e46b4cee301da5a695a39fca60abea5948c6"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap.config"
+hash = "dcb8d1e2c8574205cbd115016b2d161956d4d31aa7ef63b866cda0d67cecef2a"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap2.config"
+hash = "90811b3ee2928e9369a6840dbaab3214e20a9490536e97d2046a5afbd11b3a8c"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.rendering.config"
+hash = "d75f8fa9aa227600314670162c96a705a59b30dabc44d111357eb046563e6985"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.topo.config"
+hash = "e7ca8978dfb4a1f02c4a4968223eb1a2684b6c4e90e352d02c1e7fcdd6148f15"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.waypoint.config"
+hash = "8f4f89a3724886e92fc32c96963bb04e9e6ad233842c64d87a000618cf86ab13"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.webmap.config"
+hash = "27fdf53dd91c03fc49efafdcd66eb49889da7334b1da036dada4acf0b043feb0"
+
+[[files]]
+file = "journeymap/defaultconfig.json"
+hash = "16e6b0d27207d3641a695a6c7f2b85d5888d0e0efb1e9131ccc54464eb51695f"
+
+[[files]]
+file = "journeymap/icon/theme/academy/academy.theme2.json"
+hash = "b321cf9764b110234eca7b9d864ac38bd89ce5315571dbeb4a1a9de419ae0b2a"
+
+[[files]]
+file = "journeymap/icon/theme/academy/container/htoolbar_begin.png"
+hash = "bc8e966e662dae481ce2913e7fe0f62b60e8434a3b7bf2a1a642191e13b97776"
+
+[[files]]
+file = "journeymap/icon/theme/academy/container/htoolbar_end.png"
+hash = "bc8e966e662dae481ce2913e7fe0f62b60e8434a3b7bf2a1a642191e13b97776"
+
+[[files]]
+file = "journeymap/icon/theme/academy/container/htoolbar_inner.png"
+hash = "4e9e98131151023530d5a43d33876f84081bfefb9556ba2463bed1ade05540e8"
+
+[[files]]
+file = "journeymap/icon/theme/academy/container/vtoolbar_begin.png"
+hash = "46d97ea83ebb551a27b0fa9fbd9424067ebd0736623569171441c99b50cea2d1"
+
+[[files]]
+file = "journeymap/icon/theme/academy/container/vtoolbar_end.png"
+hash = "46d97ea83ebb551a27b0fa9fbd9424067ebd0736623569171441c99b50cea2d1"
+
+[[files]]
+file = "journeymap/icon/theme/academy/container/vtoolbar_inner.png"
+hash = "4e9e98131151023530d5a43d33876f84081bfefb9556ba2463bed1ade05540e8"
+
+[[files]]
+file = "journeymap/icon/theme/academy/control/flat_button_disabled.png"
+hash = "83d32ff15aa0e8f45148de3a3a5ccd71b444feffe87397607483154e3b7c0ae4"
+
+[[files]]
+file = "journeymap/icon/theme/academy/control/flat_button_hover.png"
+hash = "83d32ff15aa0e8f45148de3a3a5ccd71b444feffe87397607483154e3b7c0ae4"
+
+[[files]]
+file = "journeymap/icon/theme/academy/control/flat_button_off.png"
+hash = "83d32ff15aa0e8f45148de3a3a5ccd71b444feffe87397607483154e3b7c0ae4"
+
+[[files]]
+file = "journeymap/icon/theme/academy/control/flat_button_on.png"
+hash = "83d32ff15aa0e8f45148de3a3a5ccd71b444feffe87397607483154e3b7c0ae4"
+
+[[files]]
+file = "journeymap/icon/theme/academy/control/flat_toggle_disabled.png"
+hash = "b8b2aa7682e94d278638afd7682a1b2aebfea4b334af37e81f287ace04373f83"
+
+[[files]]
+file = "journeymap/icon/theme/academy/control/flat_toggle_hover.png"
+hash = "692595968d043f271614f05fad795a25a4c9a049a1721650433f192d37e64ada"
+
+[[files]]
+file = "journeymap/icon/theme/academy/control/flat_toggle_off.png"
+hash = "b8b2aa7682e94d278638afd7682a1b2aebfea4b334af37e81f287ace04373f83"
+
+[[files]]
+file = "journeymap/icon/theme/academy/control/flat_toggle_on.png"
+hash = "f5ba4168b5cb5f716b03e20c8804e95d978ed88cf6131427b9d6adcbfe46087c"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/about.png"
+hash = "4c0c86e6c26ff59f62d0fb9950bf4a941ee68a162e1c2e0ceddd23be2162a051"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/actions.png"
+hash = "c2b542e624984c33ba16fe6a098554b49f341967a752944e7e269fdcb71c2429"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/alert.png"
+hash = "983586f9f7921d2726ac2a53c232d06d722949fa77e157c1a7d98432c6dfc3e1"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/animals.png"
+hash = "f69dd9243bd212c311a2341d872b8e79eb3a7ec3b494f33e9eb2affde504984b"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/automap.png"
+hash = "07cc0644f9f73540edc4615a458467eb74474b7554c0d6f5de0507703e9a77cf"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/biome.png"
+hash = "58ce31b54f7b1b24c0a027e2c862767ef2b6cf52912f4abdc2adc4054a27ddb3"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/browser.png"
+hash = "ff65bb724a08e5349e95a3454b7cc9a139fa8d45a78237796f31cbd33a635892"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/caves.png"
+hash = "8c38e6593c9ca8a297447361828c000153a609479472350006306676e37ca290"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/close.png"
+hash = "b09d503f492134f700c50c73fc9ceefdda16134e0edf8ecc45198beae4fc6d9e"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/colorpalette.png"
+hash = "4f361d7396a293f5dc81f52bf3aed314095ae951ac93b466a45f3a53c58fd4dd"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/day.png"
+hash = "2452de72b9e65a58030ca20dc2f65105d383da9b923eaf84f4c09d6b30ca1d3c"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/delete.png"
+hash = "7794415179dd56bb063e7629591ddd13e3f2945fc57f6ee794b6d5fa18fdae47"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/disable.png"
+hash = "66f320dae8440322ce73afc2844873855fd42b5fb2e235b4c24f76ae43f293ac"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/follow.png"
+hash = "47ebd2bba7b67408bb0445f48f83a45258bc2ebfa4bb42a33083a36db972e9ba"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/grid.png"
+hash = "889a0c720d702243e39a7aab3af3a3df1ba13b8366c1c3c5cd2624d26c778cba"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/keys.png"
+hash = "e5adb9816ef232c459913cb943082a13d5f67b2f55299ab442c98bb16da8dfa1"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/layers.png"
+hash = "936372844d875f348d9615b3714fc5dd800d943928bac6531ad873af856d624d"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/monsters.png"
+hash = "b2962a9f3e435446a08dc7aace83c0eef320f482922dcc7f90f0c98c0539c7a5"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/night.png"
+hash = "13372b9c000b9395fed397268d756dd8f10b6793690a954c65eed5c4066d79fb"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/options.png"
+hash = "28536bc300859895c84561bb0608e100665ea6c162da937e6095fe10f558ce1c"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/pets.png"
+hash = "ce213a4aa78e802d1e87518079201d58269231f07166839d9e75718760fe1336"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/players.png"
+hash = "5556bc88f910cc607588aedaffefdafc6a969d904ff77333498488f20b9b72f4"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/reset.png"
+hash = "e3c62c43cfd56b77b7d9bbafe772d21af1010f891640871b8996227317f689e8"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/savemap.png"
+hash = "da43846b1c2565f5050f1c69827535666a2ed10f1d3b1ecdd65bf2016b02c24b"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/search.png"
+hash = "217079791a266e397ab22b81418a4ea116e1803fdcd8b66692f027f59921441c"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/server.png"
+hash = "210a9eecb61a36b137964c7d7bdbccdd3a50e713f9d2e14af25dd5dbf339d125"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/topo.png"
+hash = "9f298c043afab05d762a18d6bae4a25155937f6d2806e4f356466f6cd1d5ca01"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/villagers.png"
+hash = "f367f57a1fa2ea48f6766a52a0e667c8654d93ff905b8ab846021b1cb435a184"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/waypoints.png"
+hash = "1df53677cb2dcfc5c876a062b81000695a770e97d492bfd03467e8d8e79f1d10"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/zoomin.png"
+hash = "1eab60c1b3d19355c9ed3a936ea748aded40b1612a5a3a184e9065ed0134c09c"
+
+[[files]]
+file = "journeymap/icon/theme/academy/icon/zoomout.png"
+hash = "76dbdca4e02d0babb60f51b7e47ac85196b8b11f38922065d0f1f33905afae65"
 
 [[files]]
 file = "mods/Academy-Labels-1.1.0-CA184-client.jar"
