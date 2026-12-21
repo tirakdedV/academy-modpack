@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "61cd2e70b17ad33553792f15d1b5e3fcb7b8a60b4ceb3da3fbdb7453b00efdfa"
+hash = "5824fda1c95e4d81285e2033e99b2f2e239814fac7bef865cb49a451f568efe7"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3475,7 +3475,7 @@ file = "mods/BetterFurnacesReforged-1.21.1-1.1.2518.1-fabric-Academy-v2.1.jar"
 hash = "f8f2bf02c2e9a5c4d95de8e6e547177227ec614c69d276df879b999d8776a17e"
 
 [[files]]
-file = "mods/Cobbleworkers-Academy-CA184-RC18.jar"
+file = "mods/Cobbleworkers-Academy-CA184-RC20.jar"
 hash = "d1e7cbb16aef8c4b96cca22288f7db444d8932996553f0d4edffea2de352d67e"
 
 [[files]]
