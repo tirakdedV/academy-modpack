@@ -14,8 +14,18 @@ public final class PackGuardClient implements ClientModInitializer {
         ClientLoginNetworking.registerGlobalReceiver(PackGuard.CANAL, (client, handler, buf, cb) -> {
             class_2540 out = PacketByteBufs.create();
             out.method_10814(version());
+            out.method_10814(indexInstalle());
             return CompletableFuture.completedFuture(out);
         });
+    }
+
+    /** Empreinte de l'index réellement installé par packwiz (packwiz.json), plus fiable que version.txt. */
+    static String indexInstalle() {
+        try {
+            String j = Files.readString(Paths.get("packwiz.json"), StandardCharsets.UTF_8);
+            java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"indexFileHash\"\\s*:\\s*\\{[^}]*\"value\"\\s*:\\s*\"([0-9a-fA-F]+)\"").matcher(j);
+            return m.find() ? m.group(1).toLowerCase() : "";
+        } catch (Exception e) { return ""; }
     }
 
     static String version() {

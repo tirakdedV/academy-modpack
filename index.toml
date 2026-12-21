@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "d1b77b88f4b9f675a900e4143ac768a21218623cfe1703ca43162388c3271bd6"
+hash = "8c54bfab7f1ae9bd1a7148eae41e7b0a8f4ad3726e0cac70f823a2d45db9e60c"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3275,8 +3275,8 @@ file = "mods/academy-language-switcher-0.2.0-beta-CA184rc1.jar"
 hash = "0bcfba1dfc5d963b37b80558a07c553f87e7f2d156f77812e8473d684384b3d0"
 
 [[files]]
-file = "mods/academy-pack-guard-1.0.0.jar"
-hash = "8fe3314ec65036d03cd0c27b251258cc21bdbf11ab3b51f110b7a639b04a86e1"
+file = "mods/academy-pack-guard-1.0.1.jar"
+hash = "5a3b1c4934f348f8c0e59afa8e37994178a26cf4e54eeedab1d4cb8df3ada4c0"
 
 [[files]]
 file = "mods/academy-pc-fix-0.1.0-beta-CA184rc1.jar"

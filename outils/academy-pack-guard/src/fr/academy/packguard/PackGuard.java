@@ -37,6 +37,7 @@ public final class PackGuard implements ModInitializer {
     static int verifMinutes = 5;
 
     static volatile String attendue;          // version publiée en vigueur
+    static volatile String indexAttendu;      // empreinte de l'index publié (pack.toml [index] hash)
     static final Set<UUID> enRetard = ConcurrentHashMap.newKeySet();
     static ScheduledExecutorService minuterie;
     static MinecraftServer serveur;
@@ -54,8 +55,11 @@ public final class PackGuard implements ModInitializer {
                 return;
             }
             String v = lire(buf);
+            String idx = "";
+            try { if (buf.isReadable()) idx = buf.method_19772(); } catch (Throwable ignored) {}
             String a = attendue;
-            if (a != null && !a.isEmpty() && !a.equals(v)) {
+            boolean indexOk = !idx.isEmpty() && indexAttendu != null && idx.equalsIgnoreCase(indexAttendu);
+            if (a != null && !a.isEmpty() && !a.equals(v) && !indexOk) {
                 handler.method_14380(texte(
                     "§6Modpack pas à jour\n\n§fTa version : §c" + v + "§f  —  version actuelle : §a" + a + "\n\n"
                   + "§eFerme complètement le jeu et relance-le depuis Prism.\n§7La mise à jour s'installe toute seule au lancement."));
@@ -109,6 +113,8 @@ public final class PackGuard implements ModInitializer {
             Matcher m = Pattern.compile("(?m)^\\s*version\\s*=\\s*\"([^\"]+)\"").matcher(r.body());
             if (!m.find()) return;
             String nouvelle = m.group(1);
+            Matcher mi = Pattern.compile("\\[index\\][^\\[]*?hash\\s*=\\s*\"([0-9a-fA-F]+)\"").matcher(r.body());
+            if (mi.find()) indexAttendu = mi.group(1).toLowerCase();
             String ancienne = attendue;
             attendue = nouvelle;
             if (ancienne != null && !ancienne.equals(nouvelle) && serveur != null) serveur.execute(() -> annoncer(nouvelle));
