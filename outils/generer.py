@@ -171,7 +171,8 @@ def decouper_jar(rel, data):
         b = io.BytesIO()
         ident = re.sub(r"[^a-z0-9_]", "_", nom.lower())[:40] + f"_sons{i}"
         with zipfile.ZipFile(b, "w", zipfile.ZIP_STORED) as z:
-            z.writestr("fabric.mod.json", json.dumps({
+            info = zipfile.ZipInfo("fabric.mod.json", date_time=(2026, 1, 1, 0, 0, 0))  # date fixe : fichier identique d'une version à l'autre
+            z.writestr(info, json.dumps({
                 "schemaVersion": 1, "id": ident, "version": "1.0.0", "name": f"{nom} (sons {i})",
                 "description": "Sons de " + nom + " (séparés pour l'hébergement).", "environment": "*"}))
             for e in lot:
