@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "79c1c2fe97b71ef1d5c5dd85eb7af3711a1a74dc05c1ca3aeb63dcc6c8d440d6"
+hash = "b355d874a16534088e84fbc6f520d01ebc6947671b699a56d68f3aadde56f6f5"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3513,6 +3513,10 @@ hash = "6951bc3bc437e06d461dcfda061626fd04d24c2a012f8bdcf32d1e22bf2afe86"
 [[files]]
 file = "mods/academy-pc-fix-0.1.0-beta-CA184rc1.jar"
 hash = "445c3cf630ad38dde2041bcf21a2fc27f468690aa0f3ad2c3952a9d0ee51be2d"
+
+[[files]]
+file = "mods/academy-pc-verrou-1.0.0.jar"
+hash = "c2d9700d9e50c95384ac53033eda06194b5c4402e5c116ee3146e050b75e8a2a"
 
 [[files]]
 file = "mods/academy-pokedex-classic-0.3.0-beta-CA184rc1.jar"
