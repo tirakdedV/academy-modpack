@@ -54,7 +54,7 @@ hash = "aabbea5d69a4acd13eda13b69c213f802a354c66fafbdc192261a2677244cb7c"
 
 [[files]]
 file = "config/academy-pack/version.txt"
-hash = "e6e742e4f2e79b889600731a43176850667a850d7d4ff4b3ad1bc89fec1364e0"
+hash = "658e42e38159081e7af111e618484da6eaf9371197c9a359fddf5d2f009644ef"
 
 [[files]]
 file = "config/academy-pokeball-volume.txt"
@@ -3475,8 +3475,8 @@ file = "mods/BetterFurnacesReforged-1.21.1-1.1.2518.1-fabric-Academy-v2.1.jar"
 hash = "f8f2bf02c2e9a5c4d95de8e6e547177227ec614c69d276df879b999d8776a17e"
 
 [[files]]
-file = "mods/Cobbleworkers-Academy-CA184-RC25.jar"
-hash = "8c5743735f4cb2976cf4d4bb9be6c8c238e5838e423336f83ea7c9b250498a98"
+file = "mods/Cobbleworkers-Academy-CA184-RC26.jar"
+hash = "6054c55d318fab2f4456b801733c3f7420cbabd95252f46838127194bf206b49"
 
 [[files]]
 file = "mods/DeltaClient-5.6.3-no-attack3-CA184rc1-sons1.jar"
